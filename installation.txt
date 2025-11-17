@@ -1,0 +1,5 @@
+# Part 1: Packages for Supervised Learning Projects
+pip install pandas numpy scikit-learn joblib matplotlib
+
+# Part 2: Additional Packages for Unsupervised Learning Projects
+pip install mlxtend
