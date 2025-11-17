@@ -1,0 +1,11 @@
+transaction
+milk,bread,eggs
+bread,butter
+milk,eggs
+bread,milk,butter,eggs
+butter,eggs
+milk,bread
+bread,eggs,butter
+milk,butter
+eggs,bread,milk
+butter,milk,eggs

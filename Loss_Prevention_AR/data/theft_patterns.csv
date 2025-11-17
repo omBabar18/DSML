@@ -1,0 +1,11 @@
+items
+cigarettes,alcohol
+alcohol,cigarettes
+cigarettes,alcohol,chips
+chips,alcohol
+cigarettes,chips
+alcohol,chips,cigarettes
+chips,cigarettes
+alcohol,cigarettes,chips
+cigarettes,alcohol
+chips,alcohol,cigarettes

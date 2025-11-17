@@ -1,0 +1,11 @@
+path
+home,products,contact
+home,about,products
+products,contact,home
+home,about,contact
+products,about,contact
+home,products,about
+contact,products,home
+about,home,products
+products,home,contact
+home,contact,products

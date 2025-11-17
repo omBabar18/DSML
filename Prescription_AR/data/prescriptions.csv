@@ -1,0 +1,11 @@
+drugs
+aspirin,ibuprofen
+paracetamol,aspirin
+ibuprofen,paracetamol
+aspirin,paracetamol,ibuprofen
+ibuprofen,aspirin
+paracetamol,ibuprofen
+aspirin,ibuprofen,paracetamol
+paracetamol,aspirin
+ibuprofen,paracetamol,aspirin
+aspirin,paracetamol

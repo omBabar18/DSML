@@ -1,0 +1,11 @@
+courses
+math,science
+english,math
+science,english
+math,science,english
+english,science
+math,english
+science,math,english
+english,math
+science,english,math
+math,science

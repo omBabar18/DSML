@@ -1,0 +1,11 @@
+patient_id,symptom1,symptom2,symptom3,treatments
+1,5,7,8,medA,medB
+2,6,8,9,medB,medC
+3,4,6,7,medA,medC
+4,7,9,10,medA,medB,medC
+5,5,7,8,medB,medC
+6,6,8,9,medA,medB
+7,4,6,7,medC,medA
+8,7,9,10,medB,medA
+9,5,7,8,medA,medC
+10,6,8,9,medB,medC,medA
